@@ -1,4 +1,5 @@
-import sys 
+#!/usr/bin/python3
+import sys
 import os
 from asammdf import MDF
 
@@ -17,21 +18,9 @@ mdf = MDF(input_file)
 
 for group in mdf.groups:
   for channel in group.channels:
-    for d in channel.display_names: 
+    for d in channel.display_names:
       if d:
         print(channel.name + " -> " + d)
         channel.name = d
 
-mdf.save(name + "_fixed.mdf")
-
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+mdf.save(name + "_INCA.mdf")
